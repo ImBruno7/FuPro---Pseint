@@ -1,0 +1,31 @@
+#include <iostream>
+using namespace std;
+
+int main(int argc, char *argv[]) {
+	float X ; float Maximo = 0 ; float Minimo = 10000000 ; float total ;  
+	cout << "Ingrese el costo inicial por hora" << endl ; cin >> X ;
+	for (int i = 1; i <= 25; i++){
+		float hs; float salario ; 
+		cout << "Ingrese las horas trabajadas por el operario " << i << endl ; 
+		cin >> hs ;
+		if (hs > 40) {
+			salario = ((40 * X)+(1.5 * X) * (hs - 40)) ;
+		} 
+		else {
+			salario = hs * X ;
+		}
+		if (salario > Maximo) {
+			Maximo = salario ;
+		} 
+		if (salario < Minimo) {
+			Minimo = salario ;
+		}
+		total = total + salario ;
+	}
+	cout << "El salario máximo fue de: $" << Maximo << endl ;
+	cout << "El salario mínimo fue de: $" << Minimo << endl ;
+	cout << "El salario promedio fue de: $" << (total/25) << endl ;
+	cout << "El total de de gastos en salario de la empresa fue: $" << total ;
+	return 0;
+}
+

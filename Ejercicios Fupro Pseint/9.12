@@ -1,0 +1,20 @@
+#include <iostream>
+#include <matrix>
+using namespace std;
+struct Ficha_Alumno{
+	string nombre;
+	int edad,
+	float NotaFupro;
+	vector <int>materias(32);
+	
+};
+int main() {
+	getline(cin,a.nombre);
+	cin>>a.edad;
+	cin>>a.NotaFupro;
+	cin>>vector[32];
+	cout<<a.nombre<<" "<<a.edad<<vector<<"---Nota fupro:"<<a.NotaFupro<<endl;
+	
+	return 0;
+}
+

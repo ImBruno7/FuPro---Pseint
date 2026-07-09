@@ -1,0 +1,17 @@
+Algoritmo sin_titulo
+	Dimension Ventas[4,10]
+	Para P<-1 Hasta 10 Hacer
+		SumaArt<-0
+		Para S<-1 Hasta 4 Hacer
+			Leer Ventas[S,P]
+			SumaArt<-SumaArt+Ventas[S,P]
+		FinPara
+		Escribir "La empresa vendió ", SumaArt, "Del articulo: ", P
+	FinPara
+	SumaSuc3<-0
+	Para P<-1 Hasta 10 Hacer
+		SumaSuc3<-SumaSuc3+Ventas[3,P]
+	FinPara
+	Escribir "La sucursal 3 tuvo: ", SumaSuc3, " Ventas"
+	Escribir "La sucursal 1 vendió el sexto artículo", Ventas[1,6], " Veces" 
+FinAlgoritmo

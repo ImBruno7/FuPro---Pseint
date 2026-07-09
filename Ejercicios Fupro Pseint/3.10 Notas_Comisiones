@@ -1,0 +1,41 @@
+Algoritmo Notas_Comisiones_3_10
+	AC1 <- 0
+	AC2 <- 0
+	AC3 <- 0
+	AC4 <- 0
+	NC1 <- 0
+	NC2 <- 0
+	NC3 <- 0
+	NC4 <- 0
+	Repetir
+		Escribir "Escriba la nota del parcial y el número de comisión del alumno(al finalizar ponga 0 en ambos)"
+		Leer NP,C
+		Si C=1 Entonces
+			AC1 <- AC1+1
+			NC1 <- NC1+NP
+		SiNo
+			Si C=2 Entonces
+				AC2 <- AC2+1
+				NC2 <- NC2+NP
+			SiNo
+				Si C=3 Entonces
+					AC3 <- AC3+1
+					NC3 <- NC3+NP
+				SiNo
+					Si C=4 Entonces
+						AC4 <- AC4+1
+						NC4 <- NC4+NP
+					FinSi
+				FinSi
+			FinSi
+		FinSi
+	Hasta Que NP=0 Y C=0
+	PromC1 <- NC1/AC1
+	PromC2 <- NC2/AC2
+	PromC3 <- NC3/AC3
+	PromC4 <- NC4/AC4
+	Escribir 'Promedio de la comisión 1: ',PromC1,', los alumnos que hicieron el parcial fueron: ',AC1
+	Escribir 'Promedio de la comisión 2: ',PromC2,', los alumnos que hicieron el parcial fueron: ',AC2
+	Escribir 'Promedio de la comisión 3: ',PromC3,', los alumnos que hicieron el parcial fueron: ',AC3
+	Escribir 'Promedio de la comisión 4: ',PromC4,', los alumnos que hicieron el parcial fueron: ',AC4
+FinAlgoritmo

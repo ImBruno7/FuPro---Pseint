@@ -1,0 +1,42 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+int Buscar(int NumABusc, vector<int> &x);
+void Eliminar(int pos,vector<int> &x);
+
+int main() {
+	int N; cout<< "Ingrese la cantidad de datos que ingresará" << endl; cin>> N;
+	vector <int> v(N); int numero;
+	cout << "ingrese los numeros"<< endl;
+	for (int i=0;i<N;i++){
+		cin>> numero;
+		v[i]=numero;
+	}
+	int Posicion=Buscar(523, v);
+	Eliminar(Posicion, v);
+	for(int i=0;i<N-1;i++){
+		cout<< endl << v[i] << "  ";
+	}
+	return 0;
+}
+
+int Buscar(int NumABusc, vector<int> &x){
+	int aux;
+	for(int i=0; i<x.size();i++){
+		if (x[i]=NumABusc){
+			aux=i;
+		}
+	}
+return aux;}
+
+	void Eliminar(int pos,vector<int> &x){
+	for(pos; pos<(x.size()-1); pos++){
+		x[pos]=x[pos+1];
+	}
+}
+//Leer en un arreglo lineal una lista de N datos numéricos. Eliminar del arreglo el
+//valor 523. Si este dato aparece más de una vez eliminar todas las ocurrencias y
+//mostrar el modificado. Para hacerlo, codifique y utilice una función llamada
+//buscar() que devuelva la posición que un determinado elemento ocupa dentro del
+//arreglo, y otra función eliminar() que borre de un arreglo el elemento ubicado en
+//una posición especificada.	

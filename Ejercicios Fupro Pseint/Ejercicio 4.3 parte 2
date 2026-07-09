@@ -1,0 +1,18 @@
+Algoritmo sin_titulo
+	Dimension A[60]
+	Para C<-1 Hasta 5 Hacer
+		Leer A[C]
+	FinPara
+	HayGarcías<-falso
+	Para C<-1 Hasta 5 Hacer
+			Si A[C]="García" y no HayGarcías Entonces
+				Escribir "El primer garcía está en la posición"
+				Escribir C
+				Aux<-1
+			FinSi
+	FinPara
+	
+	Si Aux=0 Entonces 
+		Escribir "No se encuentra ningún garcía"
+	FinSi
+FinAlgoritmo

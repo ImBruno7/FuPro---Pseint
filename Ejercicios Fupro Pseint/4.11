@@ -1,0 +1,22 @@
+Algoritmo sin_titulo
+	Dimension M2[6,3]
+	Para i<-1 Hasta 6 Hacer
+		Para j<-1 Hasta 3 Hacer
+			M2[i,j]<-0
+		FinPara
+	FinPara
+	Leer Arq
+	Mientras Arq<>0 Hacer
+		Leer Tipo, Metros
+		M2[Arq,Tipo]<-M2[Arq,Tipo]+Metros
+		Leer Arq
+	FinMientras
+	TotalM2<-0
+	Para A<-1 Hasta 6 Hacer
+		Para T<-1 Hasta 3 Hacer
+			Escribir "El arquitecto ", A, " para el tipo de construcción ", T, " Tuvo un total de M^2:  ", M2[A,T]
+			TotalM2<-TotalM2+M2[A,T]
+		FinPara
+	FinPara
+	Escribir "La empresa proyecto un total de Metros cuadrados: ", TotalM2
+FinAlgoritmo

@@ -1,0 +1,28 @@
+Algoritmo sin_titulo
+	Dimension Ventas[4,10]
+	Para S<-1 Hasta 4 Hacer
+		Para P<-1 Hasta 10 Hacer
+			Leer Ventas[S,P]
+		FinPara
+	FinPara
+	Dimension Costos[10]
+	Para C<-1 Hasta 10 Hacer
+		Leer Costos[C]
+	FinPara
+	GanEmp<-0
+	VenMejSuc<-0
+	Para i<-1 Hasta 4 Hacer
+		GanSuc<-0
+		Para j<-1 Hasta 10 Hacer
+			GanSuc<-GanSuc+(Ventas[i,j]*Costos[j])
+		FinPara
+		Escribir "La sucursal: ", i, " Tuvo una ganancia de $", GanSuc
+		GanEmp<-GanEmp+GanSuc
+		Si GanSuc>VenMejSuc Entonces
+			VenMejSuc<-GanSuc
+			MejSuc<-i
+		FinSi
+	FinPara
+	Escribir "La empresa recaudó en total $", GanEmp
+	Escribir "La sucursal que más recaudó fue la: ", MejSuc
+FinAlgoritmo

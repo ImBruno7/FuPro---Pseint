@@ -1,0 +1,22 @@
+Algoritmo sin_titulo
+	ElMayorHastaAhora <- 0
+	ElSegundoMayorHastaAhora <- 0
+	NombreMayor<-"nadie"
+	Repetir
+		Escribir 'Ingrese el nombre y apellido de los alumnos, luego ingrese su edad (al terminar poner un n° negativo en la edad)'
+		Leer Nombre,edad
+		Si edad>ElMayorHastaAhora Entonces
+			ElSegundoMayorHastaAhora <- ElMayorHastaAhora
+			ElMayorHastaAhora <- edad
+			NombreSegundoMayor <-NombreMayor
+			NombreMayor <- Nombre
+		SiNo
+			Si edad>ElSegundoMayorHastaAhora Entonces
+				ElSegundoMayorHastaAhora <- edad
+				NombreSegundoMayor <- Nombre
+			FinSi
+		FinSi
+	Hasta Que edad<0
+	Escribir 'El mayor tiene: ',ElMayorHastaAhora, "  y es: ", NombreMayor;
+	Escribir 'El segundo mayor tiene: ',ElSegundoMayorHastaAhora, "  y es: ", NombreSegundoMayor;
+FinAlgoritmo

@@ -1,0 +1,31 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+	vector<int>Cooperadora(12,0);
+	int monto, mes;
+	cout<<"ingrese el monto y el mes";
+	cin>>monto;
+	while(monto!=0){
+		cin>>mes;
+		Cooperadora[--mes]+=monto;
+		cin>>monto;
+	}
+	int MenorMes=10000000; 
+	int aux;
+	for(int i=0;i<12;i++){
+		cout<<endl <<"El total recaudado en el mes "<< ++i << "es" <<Cooperadora[i];
+		if (Cooperadora[i]<MenorMes){
+			MenorMes=Cooperadora[i];
+			aux=i;
+		}
+	}
+cout<< endl << "El mes que menos aporto es el mes: " <<aux;
+	return 0;
+}
+
+//Una asociación cooperadora escolar recibe aportes de dinero variable de los
+//estudiantes asociados. Se leen sin orden alguno los montos aportados durante un
+//año, y la fecha correspondiente (día y mes). Estos datos terminan con el valor de
+//monto cero. Informe: a) el total recaudado por mes. b) El mes de menor aporte.

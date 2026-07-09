@@ -1,0 +1,25 @@
+#include <iostream>
+using namespace std;
+bool esprimo(int n);
+	
+int main(int argc, char *argv[]) {
+	int numinicial=2;
+	int primos=0;
+	while (primos<1000) {
+		if (esprimo(numinicial)) {
+			cout<<numinicial<<" "<<"Es primo"<<endl;
+			primos++; 
+		}
+		numinicial++;
+	}
+	return 0;
+}
+bool primo;
+bool esprimo(int n){
+	for (int i=2; i<n; i++) {
+		if (n%i==0) {
+			return false; 
+		}
+	}
+	return true;
+}

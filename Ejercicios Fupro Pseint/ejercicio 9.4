@@ -1,0 +1,35 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+	string Nombres; int Notas;
+	vector <string> Aprob(30); vector <string> Desaprob(30);
+	int ContadorAprob=0;int ContadorDesaprob=0;
+	cin>> Notas;
+	while (Notas!=0){
+		cin>> Nombres;
+		if (Notas>=6){
+			Aprob[ContadorAprob]=Nombres;
+			ContadorAprob++;
+		}else{
+			Desaprob[ContadorDesaprob]=Nombres;
+			ContadorDesaprob++;
+		}
+		cin>> Notas;
+}
+	cout << "Los alumnos aprobados fueron:" << endl;
+	for (int i=0; i<30; i++){
+		cout << Aprob[i] << "  ";
+	}
+	cout<< endl << "Los alumnos desaprobados fueron:" << endl;
+	for (int i=0; i<30; i++){
+		cout << Desaprob[i] << "   ";
+	}
+	return 0;
+}
+
+//Leer los nombres y calificaciones de un grupo de alumnos que asistieron a una
+//evaluación de programación. Los datos finalizan con la calificación 0. Generar un
+//vector con los nombres de los alumnos aprobados (calificación>=6) y otro con los
+//nombres de los no aprobados. Mostrar luego ambos vectores.

@@ -1,0 +1,28 @@
+#include <iostream>
+using namespace std;
+
+int main(int argc, char *argv[]) {
+	int N; bool primo = true ;
+	cout << "Ingrese un número natural" << endl ; cin >> N ;
+	cout << endl;
+	if (N==0 or N==1 or N==4){
+		primo = false ;
+		}
+	else 	{
+	for (int x=2; x<(N/2); x++){
+		if (N%x!= 0){
+		primo = true ;
+		}
+		else {
+		primo = false ;
+		break;
+		}
+	}
+	}
+	if (primo){
+	cout << "Es primo" ;
+	} 
+	else {
+	cout << "No es primo" ;
+	}
+	return 0 ; }

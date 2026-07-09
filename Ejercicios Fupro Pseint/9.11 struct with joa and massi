@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+struct Ficha_Alumno{
+	string nombre;
+	int edad;
+	float NotaFupro;
+};
+int main() {
+	Ficha_Alumno a, b, c;
+	getline(cin,a.nombre);
+	cin>>a.edad;
+	cin>>a.NotaFupro;
+	cout<<a.nombre<<" "<<a.edad<<"---Nota fupro:"<<a.NotaFupro<<endl;
+	return 0;
+}
+
+//Declare un tipo struct con el nombre ficha_alumno indicando al menos 10 campos
+//de tipo simple o string correspondientes a los datos de un alumno de la UNL.
+//Luego declare 3 variables de ese tipo.
